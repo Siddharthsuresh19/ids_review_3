@@ -1,0 +1,29 @@
+[
+  {
+    "ip": "10.0.0.213",
+    "username": "guest",
+    "password": "letmein",
+    "timestamp": "2025-09-21 19:38:36",
+    "score": 0.9686,
+    "action": "BLOCKED",
+    "sequence_length": 5
+  },
+  {
+    "ip": "10.0.0.213",
+    "username": "admin",
+    "password": "admin",
+    "timestamp": "2025-09-21 19:38:45",
+    "score": 0.7765,
+    "action": "BLOCKED",
+    "sequence_length": 5
+  },
+  {
+    "ip": "10.0.0.213",
+    "username": "admin",
+    "password": "admin",
+    "timestamp": "2025-09-21 19:38:45",
+    "score": 0.7225,
+    "action": "BLOCKED",
+    "sequence_length": 5
+  }
+]

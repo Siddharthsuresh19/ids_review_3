@@ -1,0 +1,20 @@
+[
+  {
+    "ip": "192.168.1.175",
+    "username": "guest",
+    "password": "pass",
+    "timestamp": "2025-09-21 19:41:28",
+    "score": 0.694,
+    "action": "BLOCKED",
+    "sequence_length": 5
+  },
+  {
+    "ip": "192.168.1.175",
+    "username": "guest",
+    "password": "pass",
+    "timestamp": "2025-09-21 19:41:28",
+    "score": 0.9245,
+    "action": "BLOCKED",
+    "sequence_length": 5
+  }
+]

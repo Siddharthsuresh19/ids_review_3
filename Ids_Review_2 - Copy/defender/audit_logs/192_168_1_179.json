@@ -1,0 +1,54 @@
+[
+  {
+    "ip": "192.168.1.179",
+    "username": "admin",
+    "password": "test",
+    "timestamp": "2025-09-21 18:43:10",
+    "score": 0.907,
+    "action": "BLOCKED"
+  },
+  {
+    "ip": "192.168.1.179",
+    "username": "admin",
+    "password": "test",
+    "timestamp": "2025-09-21 18:43:10",
+    "score": 0.693,
+    "action": "BLOCKED"
+  },
+  {
+    "ip": "192.168.1.179",
+    "username": "admin",
+    "password": "admin",
+    "timestamp": "2025-09-21 19:35:28",
+    "score": 0.7747,
+    "action": "BLOCKED",
+    "sequence_length": 5
+  },
+  {
+    "ip": "192.168.1.179",
+    "username": "admin",
+    "password": "admin",
+    "timestamp": "2025-09-21 19:35:28",
+    "score": 0.9023,
+    "action": "BLOCKED",
+    "sequence_length": 5
+  },
+  {
+    "ip": "192.168.1.179",
+    "username": "admin",
+    "password": "admin",
+    "timestamp": "2025-09-21 19:35:28",
+    "score": 0.7146,
+    "action": "BLOCKED",
+    "sequence_length": 5
+  },
+  {
+    "ip": "192.168.1.179",
+    "username": "admin",
+    "password": "admin",
+    "timestamp": "2025-09-21 19:35:28",
+    "score": 0.6663,
+    "action": "BLOCKED",
+    "sequence_length": 5
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "ip": "127.0.0.41",
+    "username": "guest",
+    "password": "test",
+    "timestamp": "2025-09-21 18:43:07",
+    "score": 0.924,
+    "action": "BLOCKED"
+  },
+  {
+    "ip": "127.0.0.41",
+    "username": "guest",
+    "password": "test",
+    "timestamp": "2025-09-21 18:43:07",
+    "score": 0.706,
+    "action": "BLOCKED"
+  },
+  {
+    "ip": "127.0.0.41",
+    "username": "admin",
+    "password": "pass",
+    "timestamp": "2025-09-21 18:43:42",
+    "score": 0.6545,
+    "action": "BLOCKED",
+    "sequence_length": 5
+  }
+]

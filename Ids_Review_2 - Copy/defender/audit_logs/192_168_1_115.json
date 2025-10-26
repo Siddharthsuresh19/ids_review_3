@@ -1,0 +1,18 @@
+[
+  {
+    "ip": "192.168.1.115",
+    "username": "test",
+    "password": "admin",
+    "timestamp": "2025-09-21 18:42:56",
+    "score": 0.904,
+    "action": "BLOCKED"
+  },
+  {
+    "ip": "192.168.1.115",
+    "username": "test",
+    "password": "admin",
+    "timestamp": "2025-09-21 18:42:56",
+    "score": 0.685,
+    "action": "BLOCKED"
+  }
+]

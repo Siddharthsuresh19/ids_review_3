@@ -1,0 +1,18 @@
+[
+  {
+    "ip": "10.0.0.205",
+    "username": "admin",
+    "password": "letmein",
+    "timestamp": "2025-09-21 18:43:29",
+    "score": 0.871,
+    "action": "BLOCKED"
+  },
+  {
+    "ip": "10.0.0.205",
+    "username": "admin",
+    "password": "letmein",
+    "timestamp": "2025-09-21 18:43:29",
+    "score": 0.669,
+    "action": "BLOCKED"
+  }
+]

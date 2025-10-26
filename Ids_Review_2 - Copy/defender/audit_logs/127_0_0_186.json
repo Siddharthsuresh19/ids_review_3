@@ -1,0 +1,11 @@
+[
+  {
+    "ip": "127.0.0.186",
+    "username": "user",
+    "password": "test",
+    "timestamp": "2025-09-21 19:36:49",
+    "score": 0.6635,
+    "action": "BLOCKED",
+    "sequence_length": 5
+  }
+]

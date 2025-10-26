@@ -1,0 +1,11 @@
+[
+  {
+    "ip": "192.168.1.143",
+    "username": "admin",
+    "password": "letmein",
+    "timestamp": "2025-09-21 19:59:26",
+    "score": 0.9891,
+    "action": "BLOCKED",
+    "sequence_length": 5
+  }
+]
